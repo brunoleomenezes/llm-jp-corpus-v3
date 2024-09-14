@@ -55,13 +55,11 @@
     - ja_wiki
         - 日本語Wikipedia (20230720版)
     - kaken
-        - 
     
 - en
     - en_wiki
         - 英語Wikipedia (20230720版)
     - en_dolma
-        - 
 - ko/ko_wiki
     - 韓国語Wikipedia
 - zh/zh_wiki
