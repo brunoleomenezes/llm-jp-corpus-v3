@@ -1,0 +1,87 @@
+[README in English](https://gitlab.llm-jp.nii.ac.jp/datasets/llm-jp-corpus/-/blob/main/README.md?ref_type=heads)
+
+# LLM-jp Corpus v3
+このデータセットは、大規模言語モデルを事前学習するための日本語・英語・コードからなるコーパスです。 [LLM-jp](https://llm-jp.nii.ac.jp/)のコーパス構築ワーキンググループ(WG)が作成し、[LLM-jpモデルv3](https://huggingface.co/llm-jp/llm-jp-13b-v2.0)の構築に用いました。 
+
+# データセットの構造・詳細
+データセットの構造は以下の通りです。 各ディレクトリには複数のjsonl.gzファイルがあります。なお、英語のコーパスの一部に[the Pile](https://pile.eleuther.ai/)を利用しましたが、現在は配布されていないため、このデータセットには含まれていません。
+
+```
+. (Total size : 2.7TB) 
+├── code
+│   └── code_stack
+├── en
+│   ├── en_dolma
+│   │   ├── c4
+│   │   ├── cc-head
+│   │   ├── gutenberg
+│   │   ├── pes2o
+│   │   ├── reddit
+│   │   └── wiki
+│   └── en_wiki
+├── ja
+│   ├── ja_cc
+│   │   ├── level0
+│   │   ├── level1
+│   │   └── level2
+│   ├── ja_warp_html
+│   │   ├── level0
+│   │   ├── level1
+│   │   └── level2
+│   ├── ja_warp_pdf
+│   │   ├── e0
+│   │   └── e0.2
+│   ├── ja_wiki
+│   └── kaken
+├── ko
+│   └── ko_wiki
+└── zh
+    └── zh_wiki  
+```
+( ) : jsonl.gzファイルの総サイズ
+- それぞれのjsonlファイルは、テキスト内容の`text`キーと、文書idやurlなどの追加情報を含む`meta`キーで構成されています。
+
+- ja
+    - ja_cc
+        - [Common Crawl](https://commoncrawl.org/)全量からテキスト抽出、フィルタリングした日本語のコーパスです。
+        - フィルタリングには[Uzushio](https://github.com/WorksApplications/uzushio)を利用しています。
+        - `level0`は、重複ページを含みません。
+        - `level1`は、少量の重複部分があるページが含まれる可能性がありますが、ほとんどはユニークなものです。
+        - `level2`は、
+        - 実際に使用したフィルタリング設定は[ここ](https://github.com/WorksApplications/uzushio/blob/main/scripts/pipeline_03a.conf)を参照してください。
+        - 詳細は[これらのQiita記事](https://qiita.com/eiennohito/items/0774662332778c27116f)を参照してください。
+    - ja_warp_html/ja_warp_pdf
+        - 国立国会図書館のインターネット資料収集保存事業で集めれたデータセット
+    - ja_wiki
+        - 日本語Wikipedia (20230720版)
+    - kaken
+        - 
+    
+- en
+    - en_wiki
+        - 英語Wikipedia (20230720版)
+    - en_dolma
+        - 
+- ko/ko_wiki
+    - 韓国語Wikipedia
+- zh/zh_wiki
+    - 中国語Wikipedia
+- code/code_stack
+    - [the Stack v1](https://huggingface.co/datasets/bigcode/the-stack)
+
+## 参考文献
+- *Uzushio: A Distributed Huge Corpus Processor for the LLM Era.* Arseny Tolmachev, Masayoshi Hayashi, Takuro Niitsuma, Rintaro Enomoto, Hao Wang, Shuhei Kurita, Daisuke Kawahara, Kazuma Takaoka, and Yoshitaka Uchida. NLP2024. [PDF](https://www.anlp.jp/proceedings/annual_meeting/2024/pdf_dir/P3-25.pdf)
+
+- *大規模言語モデル開発における
+日本語 Web 文書のフィルタリング手法の検証.* Rintaro Enomoto, Arseny Tolmachev, Takuro Niitsuma, Shuhei Kurita, and Daisuke Kawahara. NLP2024. [PDF](https://www.anlp.jp/proceedings/annual_meeting/2024/pdf_dir/P8-6.pdf)
+
+- *Uzushio: a preprocessing tool for LLM pretraining corpora.* Arseny Tolmachev. [Qiita](https://qiita.com/eiennohito/items/0774662332778c27116f)
+
+# ライセンス
+- Common Crawl: [ODC-BY](https://opendatacommons.org/licenses/by/1-0/) (このデータセットを利用する場合は、 [Common Crawl terms of use](https://commoncrawl.org/terms-of-use) にも従う必要があります。)
+- Wikipedia : [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)
+- the Stack : リポジトリごとのライセンス
+
+## 謝辞
+- 本研究のテキスト抽出処理は、JST PRESTO JPMJPR20C2およびJSPS科研費JP22K17983によって支援されました。
+- Uzushioにおける低品質コンテンツのフィルタリングに文書圧縮率を使用しました。このアイデアは、LLM-jpコーパス構築WGで小田悠介氏によって提案されました。
