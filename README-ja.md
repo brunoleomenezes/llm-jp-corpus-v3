@@ -43,17 +43,17 @@
 
 - ja
     - ja_cc
-        - [Common Crawl](https://commoncrawl.org/)全量からテキスト抽出、フィルタリングした日本語のコーパスです。
-        - フィルタリングには[Uzushio](https://github.com/WorksApplications/uzushio)を利用しています。
-        - `level0`: 重複ページを含みません。
-        - `level1`: 少量の重複部分があるページが含まれる可能性がありますが、ほとんどはユニークなものです。
-        - `level2`: level1とは別に少量の重複部分があるページが含まれる可能性がありますが、ほとんどはユニークなものです。
-        - 実際に使用したフィルタリング設定は[ここ](https://github.com/WorksApplications/uzushio/blob/main/scripts/pipeline_03a.conf)を参照してください。
-        - 詳細は[これらのQiita記事](https://qiita.com/eiennohito/items/0774662332778c27116f)を参照してください。
+        - [Common Crawl](https://commoncrawl.org/)全量からテキスト抽出、フィルタリングした日本語コーパス
+        - フィルタリングには[Uzushio](https://github.com/WorksApplications/uzushio)を利用
+            - `level0`: 重複ページを含まない
+            - `level1`: 少量の重複部分があるページが含まれる可能性があるが、ほとんどはユニーク
+            - `level2`: level1とは別に少量の重複部分があるページが含まれる可能性があるが、ほとんどはユニーク
+        - 実際に使用したフィルタリング設定は[ここ](https://github.com/WorksApplications/uzushio/blob/main/scripts/pipeline_03a.conf)を参照
+        - 詳細は[これらのQiita記事](https://qiita.com/eiennohito/items/0774662332778c27116f)を参照
     - ja_warp_html/ja_warp_pdf
         - 国立国会図書館[インターネット資料収集保存事業](https://warp.ndl.go.jp/)（WARP）で収集されたWebサイトのURL (当該URLリストは同館から提供) を基にクロールして得たテキスト
-        - `ja_warp_pdf/e0`: Word, TeX, 一太郎で作成されたPDFから抽出したテキスト
-        - `ja_warp_pdf/e0.2`: PowerPointやExcelなどで作成されたPDFから抽出したテキスト
+            - `ja_warp_pdf/e0`: Word, TeX, 一太郎で作成されたPDFから抽出したテキスト
+            - `ja_warp_pdf/e0.2`: PowerPointやExcelなどで作成されたPDFから抽出したテキスト
     - ja_wiki
         - 日本語Wikipedia (20230720版)
     - kaken
