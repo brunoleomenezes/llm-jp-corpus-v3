@@ -44,17 +44,17 @@ This dataset has the following structure. Each directory contains multiple jsonl
 - Each jsonl has a `text` key, which is the main body of text, and a `meta` key, which contains additional information, such as document id and url.
 
 - ja_cc
-    - This is a Japanese corpus that was extracted and filtered from the whole of [Common Crawl](https://commoncrawl.org/).
+    - A Japanese corpus that was extracted and filtered from the whole of [Common Crawl](https://commoncrawl.org/).
     - The filtering process was conducted using [Uzushio](https://github.com/WorksApplications/uzushio).
-    - `level0` does not contain duplicate pages.  
-    - `level1` can contain pages with slightly duplicate content, but mostly novel ones.  
-    - `level2` can also contain pages with small duplicate parts, separate from level1, but most are unique.
+        - `level0` does not contain duplicate pages.  
+        - `level1` can contain pages with slightly duplicate content, but mostly novel ones.  
+        - `level2` can also contain pages with small duplicate parts, separate from level1, but most are unique.
     - The filtering settings actually used can be found [here](https://github.com/WorksApplications/uzushio/blob/main/scripts/pipeline_03a.conf). 
-    - For details, please refer to [these Qiita articles](https://qiita.com/eiennohito/items/0774662332778c27116f)
+    - For details, please refer to [these Qiita articles](https://qiita.com/eiennohito/items/0774662332778c27116f).
 - ja_warp_html/ja_warp_pdf
     - Texts crawled from websites based on URLs collected by [the Web Archiving Project](https://warp.ndl.go.jp) (WARP) of the National Diet Library (NDL). The URL list was provided by NDL.
-    - `ja_warp_pdf/e0`: Texts extracted from PDFs created in Word, TeX, or Ichitaro.
-    - `ja_warp_pdf/e0.2`: Text extracted from PDFs created in PowerPoint, Excel, etc.
+        - `ja_warp_pdf/e0`: Texts extracted from PDFs created in Word, TeX, or Ichitaro.
+        - `ja_warp_pdf/e0.2`: Text extracted from PDFs created in PowerPoint, Excel, etc.
 - ja/ja_wiki
     - Japanese Wikipedia (20230720 version)
 - kaken
