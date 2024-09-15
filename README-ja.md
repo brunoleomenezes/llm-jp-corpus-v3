@@ -7,7 +7,7 @@
 データセットの構造は以下の通りです。 各ディレクトリには複数のjsonl.gzファイルがあります。なお、英語のコーパスの一部に[the Pile](https://pile.eleuther.ai/)を利用しましたが、現在は配布されていないため、このデータセットには含まれていません。
 
 ```
-. (Total token # : 1700B) 
+. (Total File Size : 2.7TB) (Total token # : 1700B) 
 ├── code (114B)
 │   └── code_stack
 ├── en (950B)
