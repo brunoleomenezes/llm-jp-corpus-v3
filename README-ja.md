@@ -4,10 +4,10 @@
 このデータセットは、大規模言語モデルを事前学習するための日本語・英語・コードと少量の中国語、韓国語からなるコーパスです。 [LLM-jp](https://llm-jp.nii.ac.jp/)のコーパス構築ワーキンググループ(WG)が作成し、[LLM-jpモデルv3]()の構築に用いました。 
 
 # データセットの構造・詳細
-データセットの構造は以下の通りです。 各ディレクトリには複数のjsonl.gzファイルがあります。なお、英語のコーパスの一部に[the Pile](https://pile.eleuther.ai/)を利用しましたが、現在は配布されていないため、このデータセットには含まれていません。
+データセットの構造は以下の通りです。 各ディレクトリには複数のjsonl.gzファイルがあります。
 
 ```
-. (Total File Size : 2.7TB) (Total token # : 1700B) 
+. (Total File Size : 2.7TB) (Total token # : 1.7T) 
 ├── code (114B)
 │   └── code_stack
 ├── en (950B)
@@ -19,16 +19,16 @@
 │   │   ├── reddit (83B)
 │   │   └── wiki (3.9B)
 │   └── en_wiki (4.7B)
-├── ja (633B)
-│   ├── ja_cc (380B)
+├── ja (592B)
+│   ├── ja_cc (381B)
 │   │   ├── level0
 │   │   ├── level1
 │   │   └── level2
-│   ├── ja_warp_html (1B)
+│   ├── ja_warp_html (1.3B)
 │   │   ├── level0
 │   │   ├── level1
 │   │   └── level2
-│   ├── ja_warp_pdf (250B)
+│   ├── ja_warp_pdf (207B)
 │   │   ├── e0
 │   │   └── e0.2
 │   ├── ja_wiki (1.3B)
@@ -38,7 +38,7 @@
 └── zh (0.3B)
     └── zh_wiki  
 ```
-( ) : 総トークン数
+( ) : llm-jp-tokenizer v3によるトークン数
 - それぞれのjsonlファイルは、テキスト内容の`text`キーと、文書idやurlなどの追加情報を含む`meta`キーで構成されています。
 
 - ja
@@ -56,7 +56,7 @@
         - PDFは抽出後、文中の不要な改行を削除しています。
     - ja_wiki
         - 日本語Wikipedia (20230720版)
-    -kaken
+    - kaken
         - KAKEN (科学研究費助成事業データベース) における各研究課題の概要テキスト
 - en
     - en_wiki
@@ -80,7 +80,9 @@ for Language Model Development in Japanese.* Rintaro Enomoto, Arseny Tolmachev, 
 
 # ライセンス
 - Common Crawl: [ODC-BY](https://opendatacommons.org/licenses/by/1-0/) (このデータセットを利用する場合は、 [Common Crawl terms of use](https://commoncrawl.org/terms-of-use) にも従う必要があります。)
+- KAKEN, WARP HTML/PDF: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Wikipedia : [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)
+- Dolma : [ODC-BY](https://opendatacommons.org/licenses/by/1-0/)
 - the Stack : リポジトリごとのライセンス
 
 ## 謝辞
