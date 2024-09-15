@@ -2,13 +2,13 @@
 
 # LLM-jp Corpus v3
 
-This dataset is a corpus consisting of Japanese, English, code, and a small amount of Chinese and Korean, intended for pretraining large language models. It was created by [LLM-jp](https://llm-jp.nii.ac.jp/)'s corpus building working group (WG) and used to build [the LLM-jp v3 models]().
+This dataset is a corpus consisting of Japanese, English, code, and a small amount of Chinese and Korean text, intended for pretraining large language models. It was created by [LLM-jp](https://llm-jp.nii.ac.jp/)'s corpus building working group (WG) and used to build the LLM-jp-3 models.
 
 ## Dataset Structure and Details
-This dataset has the following structure. Each directory contains multiple jsonl.gz files. Note that we used [the Pile](https://pile.eleuther.ai/) as a part of our English corpus, but it is not included in this dataset because it is no longer distributed.  
+This dataset has the following structure. Each directory contains multiple jsonl.gz files.
 
 ```
-. (Total File Size : 2.7TB) (Total token # : 1700B) 
+. (Total File Size : 2.7TB) (Total token # : 1.7T) 
 ├── code (114B)
 │   └── code_stack
 ├── en (950B)
@@ -20,16 +20,16 @@ This dataset has the following structure. Each directory contains multiple jsonl
 │   │   ├── reddit (83B)
 │   │   └── wiki (3.9B)
 │   └── en_wiki (4.7B)
-├── ja (633B)
-│   ├── ja_cc (380B)
+├── ja (592B)
+│   ├── ja_cc (381B)
 │   │   ├── level0
 │   │   ├── level1
 │   │   └── level2
-│   ├── ja_warp_html (1B)
+│   ├── ja_warp_html (1.3B)
 │   │   ├── level0
 │   │   ├── level1
 │   │   └── level2
-│   ├── ja_warp_pdf (250B)
+│   ├── ja_warp_pdf (207B)
 │   │   ├── e0
 │   │   └── e0.2
 │   ├── ja_wiki (1.3B)
@@ -39,7 +39,7 @@ This dataset has the following structure. Each directory contains multiple jsonl
 └── zh (0.3B)
     └── zh_wiki  
 ```
-( ) : Total number of tokens 
+( ) : Total number of tokens based on llm-jp-tokenizer v3
 
 - Each jsonl has a `text` key, which is the main body of text, and a `meta` key, which contains additional information, such as document id and url.
 
@@ -52,19 +52,19 @@ This dataset has the following structure. Each directory contains multiple jsonl
     - The filtering settings actually used can be found [here](https://github.com/WorksApplications/uzushio/blob/main/scripts/pipeline_03a.conf). 
     - For details, please refer to [these Qiita articles](https://qiita.com/eiennohito/items/0774662332778c27116f)
 - ja_warp_html/ja_warp_pdf
-    - Texts crawled from websites based on URLs collected through the National Diet Library's Web Archiving Project (WARP). The URL list was provided by the library.
-    - PDFs were collected from 50M PDFs out of 160M URLs, and text was extracted from 39M documents.
-    - After extraction, unnecessary line breaks in the text were removed.
+    - Texts crawled from websites based on URLs collected by [the Web Archiving Project](https://warp.ndl.go.jp) (WARP) of the National Diet Library (NDL). The URL list was provided by NDL.
+    - `ja_warp_pdf/e0`: Texts extracted from PDFs created in Word, TeX, or Ichitaro.
+    - `ja_warp_pdf/e0.2`: Text extracted from PDFs created in PowerPoint, Excel, etc.
 - ja/ja_wiki
     - Japanese Wikipedia (20230720 version)
 - kaken
-    - Abstract texts for each research project from KAKEN (Grants-in-Aid for Scientific Research Database).
+    - Abstract text for each research project from [KAKEN](https://kaken.nii.ac.jp/) (Grants-in-Aid for Scientific Research Database).
 
 - en
     - en_wiki
         - English Wikipedia (20230720 version)
     - en_dolma
-        - A portion of the Dolma dataset, consisting of English web content, academic publications, books, and more.
+        - A portion of the [Dolma](https://arxiv.org/abs/2402.00159) dataset, consisting of English web content, academic publications, books, and more.
 - ko/ko_wiki
     - Korean Wikipedia
 - zh/zh_wiki
@@ -83,10 +83,14 @@ for Language Model Development in Japanese.* Rintaro Enomoto, Arseny Tolmachev, 
 
 ## License
 - Common Crawl: [ODC-BY](https://opendatacommons.org/licenses/by/1-0/) (By using this dataset, you are also bound by the [Common Crawl terms of use](https://commoncrawl.org/terms-of-use).)
-- Wikipedia : [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)
-- Stack : License per repository
+- KAKEN, WARP HTML/PDF: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Wikipedia: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ja)
+- Dolma: [ODC-BY](https://opendatacommons.org/licenses/by/1-0/)
+- Stack: License per repository
 
 ## Acknowledgements
-- The text extraction process of this study was supported by JST PRESTO JPMJPR20C2 and JSPS KAKENHI JP22K17983.
+- The text extraction process of this work was supported by JST PRESTO JPMJPR20C2 and JSPS KAKENHI JP22K17983.
 - To filter low-quality contents, the document compression rate was used. This idea was proposed by Yusuke
 Oda at one of the LLM-jp corpus building WG meetings.
+- The URL list of websites collected by WARP was provided by NDL.
+- The abstract text for each research project from KAKEN, which is operated by NII, was used.
