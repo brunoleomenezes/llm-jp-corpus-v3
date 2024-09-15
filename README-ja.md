@@ -1,4 +1,4 @@
-[README in English](https://gitlab.llm-jp.nii.ac.jp/datasets/llm-jp-corpus/-/blob/main/README.md?ref_type=heads)
+[README in English](https://gitlab.llm-jp.nii.ac.jp/datasets/llm-jp-corpus-v3/-/blob/main/README.md?ref_type=heads)
 
 # LLM-jp Corpus v3
 このデータセットは、大規模言語モデルを事前学習するための日本語・英語・コードと少量の中国語、韓国語からなるコーパスです。 [LLM-jp](https://llm-jp.nii.ac.jp/)のコーパス構築ワーキンググループ(WG)が作成し、[LLM-jpモデルv3]()の構築に用いました。 
