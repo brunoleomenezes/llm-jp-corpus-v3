@@ -88,3 +88,4 @@ for Language Model Development in Japanese.* Rintaro Enomoto, Arseny Tolmachev, 
 ## 謝辞
 - 本研究のテキスト抽出処理は、JST PRESTO JPMJPR20C2およびJSPS科研費JP22K17983によって支援されました。
 - Uzushioにおける低品質コンテンツのフィルタリングに文書圧縮率を使用しました。このアイデアは、LLM-jpコーパス構築WGで小田悠介氏によって提案されました。
+- WARPで収集されたWebサイトのURLリストは国立国会図書館から提供いただきました。
