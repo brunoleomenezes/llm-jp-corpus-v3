@@ -1,44 +1,44 @@
 [README in English](https://gitlab.llm-jp.nii.ac.jp/datasets/llm-jp-corpus/-/blob/main/README.md?ref_type=heads)
 
 # LLM-jp Corpus v3
-このデータセットは、大規模言語モデルを事前学習するための日本語・英語・コードからなるコーパスです。 [LLM-jp](https://llm-jp.nii.ac.jp/)のコーパス構築ワーキンググループ(WG)が作成し、[LLM-jpモデルv3](https://huggingface.co/llm-jp/llm-jp-13b-v2.0)の構築に用いました。 
+このデータセットは、大規模言語モデルを事前学習するための日本語・英語・コードからなるコーパスです。 [LLM-jp](https://llm-jp.nii.ac.jp/)のコーパス構築ワーキンググループ(WG)が作成し、[LLM-jpモデルv3]()の構築に用いました。 
 
 # データセットの構造・詳細
 データセットの構造は以下の通りです。 各ディレクトリには複数のjsonl.gzファイルがあります。なお、英語のコーパスの一部に[the Pile](https://pile.eleuther.ai/)を利用しましたが、現在は配布されていないため、このデータセットには含まれていません。
 
 ```
-. (Total size : 2.7TB) 
-├── code
+. (Total token # : 1700B) 
+├── code (114B)
 │   └── code_stack
-├── en
-│   ├── en_dolma
-│   │   ├── c4
-│   │   ├── cc-head
-│   │   ├── gutenberg
-│   │   ├── pes2o
-│   │   ├── reddit
-│   │   └── wiki
-│   └── en_wiki
-├── ja
-│   ├── ja_cc
+├── en (950B)
+│   ├── en_dolma (945B)
+│   │   ├── c4 (181B)
+│   │   ├── cc-head (608B)
+│   │   ├── gutenberg (5.5B)
+│   │   ├── pes2o (62B)
+│   │   ├── reddit (83B)
+│   │   └── wiki (3.9B)
+│   └── en_wiki (4.7B)
+├── ja (633B)
+│   ├── ja_cc (380B)
 │   │   ├── level0
 │   │   ├── level1
 │   │   └── level2
-│   ├── ja_warp_html
+│   ├── ja_warp_html (1B)
 │   │   ├── level0
 │   │   ├── level1
 │   │   └── level2
-│   ├── ja_warp_pdf
+│   ├── ja_warp_pdf (250B)
 │   │   ├── e0
 │   │   └── e0.2
-│   ├── ja_wiki
-│   └── kaken
-├── ko
+│   ├── ja_wiki (1.3B)
+│   └── kaken (0.9B)
+├── ko (0.8B)
 │   └── ko_wiki
-└── zh
+└── zh (0.3B)
     └── zh_wiki  
 ```
-( ) : jsonl.gzファイルの総サイズ
+( ) : 総トークン数
 - それぞれのjsonlファイルは、テキスト内容の`text`キーと、文書idやurlなどの追加情報を含む`meta`キーで構成されています。
 
 - ja
@@ -47,19 +47,20 @@
         - フィルタリングには[Uzushio](https://github.com/WorksApplications/uzushio)を利用しています。
         - `level0`は、重複ページを含みません。
         - `level1`は、少量の重複部分があるページが含まれる可能性がありますが、ほとんどはユニークなものです。
-        - `level2`は、
+        - `level2`は、level1とは別に少量の重複部分があるページが含まれる可能性がありますが、ほとんどはユニークなものです。
         - 実際に使用したフィルタリング設定は[ここ](https://github.com/WorksApplications/uzushio/blob/main/scripts/pipeline_03a.conf)を参照してください。
         - 詳細は[これらのQiita記事](https://qiita.com/eiennohito/items/0774662332778c27116f)を参照してください。
     - ja_warp_html/ja_warp_pdf
-        - 国立国会図書館のインターネット資料収集保存事業で集めれたデータセット
+        - 国立国会図書館のインターネット資料収集保存事業で集めれたデータセット。
+        - PDFは160MのURLから50MのPDFを収集し、39Mの文書から抽出しています。
+        - PDFは抽出後、文中の不要な改行を削除しています。
     - ja_wiki
         - 日本語Wikipedia (20230720版)
-    - kaken
-    
 - en
     - en_wiki
         - 英語Wikipedia (20230720版)
     - en_dolma
+        - 英語のWebコンテンツ、学術出版物、書籍などからなる[Dolma](https://arxiv.org/abs/2402.00159)データセットの一部
 - ko/ko_wiki
     - 韓国語Wikipedia
 - zh/zh_wiki
