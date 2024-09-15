@@ -1,7 +1,7 @@
 [README in English](https://gitlab.llm-jp.nii.ac.jp/datasets/llm-jp-corpus-v3/-/blob/main/README.md?ref_type=heads)
 
 # LLM-jp Corpus v3
-このデータセットは、大規模言語モデルを事前学習するための日本語・英語・コードと少量の中国語、韓国語からなるコーパスです。 [LLM-jp](https://llm-jp.nii.ac.jp/)のコーパス構築ワーキンググループ(WG)が作成し、[LLM-jpモデルv3]()の構築に用いました。 
+このデータセットは、大規模言語モデルを事前学習するための日本語・英語・コードと少量の中国語、韓国語からなるコーパスです。 [LLM-jp](https://llm-jp.nii.ac.jp/)のコーパス構築ワーキンググループ(WG)が作成し、LLM-jpモデルv3の構築に用いました。 
 
 # データセットの構造・詳細
 データセットの構造は以下の通りです。 各ディレクトリには複数のjsonl.gzファイルがあります。
@@ -45,15 +45,15 @@
     - ja_cc
         - [Common Crawl](https://commoncrawl.org/)全量からテキスト抽出、フィルタリングした日本語のコーパスです。
         - フィルタリングには[Uzushio](https://github.com/WorksApplications/uzushio)を利用しています。
-        - `level0`は、重複ページを含みません。
-        - `level1`は、少量の重複部分があるページが含まれる可能性がありますが、ほとんどはユニークなものです。
-        - `level2`は、level1とは別に少量の重複部分があるページが含まれる可能性がありますが、ほとんどはユニークなものです。
+        - `level0`: 重複ページを含みません。
+        - `level1`: 少量の重複部分があるページが含まれる可能性がありますが、ほとんどはユニークなものです。
+        - `level2`: level1とは別に少量の重複部分があるページが含まれる可能性がありますが、ほとんどはユニークなものです。
         - 実際に使用したフィルタリング設定は[ここ](https://github.com/WorksApplications/uzushio/blob/main/scripts/pipeline_03a.conf)を参照してください。
         - 詳細は[これらのQiita記事](https://qiita.com/eiennohito/items/0774662332778c27116f)を参照してください。
     - ja_warp_html/ja_warp_pdf
         - 国立国会図書館インターネット資料収集保存事業（WARP）で収集されたWebサイトのURL (当該URLリストは同館から提供) を基にクロールして得たテキスト
-        - PDFは160MのURLから50MのPDFを収集し、39Mの文書から抽出しています。
-        - PDFは抽出後、文中の不要な改行を削除しています。
+        - `ja_warp_pdf/e0`: Word, TeX, 一太郎で作成されたPDFから抽出したテキスト
+        - `ja_warp_pdf/e0.2`: PowerPointやExcelなどで作成されたPDFから抽出したテキスト
     - ja_wiki
         - 日本語Wikipedia (20230720版)
     - kaken
@@ -89,3 +89,4 @@ for Language Model Development in Japanese.* Rintaro Enomoto, Arseny Tolmachev, 
 - 本研究のテキスト抽出処理は、JST PRESTO JPMJPR20C2およびJSPS科研費JP22K17983によって支援されました。
 - Uzushioにおける低品質コンテンツのフィルタリングに文書圧縮率を使用しました。このアイデアは、LLM-jpコーパス構築WGで小田悠介氏によって提案されました。
 - WARPで収集されたWebサイトのURLリストは国立国会図書館から提供いただきました。
+- 国立情報学研究所の[KAKEN](https://kaken.nii.ac.jp/)における各研究課題の概要テキストを使用しました。
