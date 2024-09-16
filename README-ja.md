@@ -53,7 +53,7 @@
         - 実際に使用したフィルタリング設定は[ここ](https://github.com/WorksApplications/uzushio/blob/main/scripts/pipeline_03a.conf)を参照
         - 詳細は[これらのQiita記事](https://qiita.com/eiennohito/items/0774662332778c27116f)を参照
     - ja_warp_html/ja_warp_pdf
-        - 国立国会図書館[インターネット資料収集保存事業](https://warp.ndl.go.jp/)（WARP）で収集されたWebサイトのURL (当該URLリストは同館から提供) を基にクロールして得たテキスト
+        - 国立国会図書館[インターネット資料収集保存事業](https://warp.ndl.go.jp/)（WARP）で収集されたWebサイトのURL (当該URLリストは同館から提供) を基にクロールし抽出したテキスト
             - `ja_warp_pdf/e0`: Word, TeX, 一太郎で作成されたPDFから抽出したテキスト
             - `ja_warp_pdf/e0.2`: PowerPointやExcelなどで作成されたPDFから抽出したテキスト
     - ja_wiki
