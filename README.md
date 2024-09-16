@@ -39,7 +39,7 @@ This dataset has the following structure. Each directory contains multiple jsonl
 └── zh (0.3B)
     └── zh_wiki  
 ```
-( ) : Total number of tokens based on llm-jp-tokenizer v3
+( ) : Number of tokens based on llm-jp-tokenizer v3
 
 - Each jsonl has a `text` key, which is the main body of text, and a `meta` key, which contains additional information, such as document id and url.
 
@@ -52,9 +52,9 @@ This dataset has the following structure. Each directory contains multiple jsonl
     - The filtering settings actually used can be found [here](https://github.com/WorksApplications/uzushio/blob/main/scripts/pipeline_03a.conf). 
     - For details, please refer to [these Qiita articles](https://qiita.com/eiennohito/items/0774662332778c27116f).
 - ja_warp_html/ja_warp_pdf
-    - Texts crawled from websites based on URLs collected by [the Web Archiving Project](https://warp.ndl.go.jp) (WARP) of the National Diet Library (NDL). The URL list was provided by NDL.
+    - Texts crawled from websites based on URLs collected by [the Web Archiving Project](https://warp.ndl.go.jp/) (WARP) of the National Diet Library (NDL). The URL list was provided by NDL.
         - `ja_warp_pdf/e0`: Texts extracted from PDFs created in Word, TeX, or Ichitaro.
-        - `ja_warp_pdf/e0.2`: Text extracted from PDFs created in PowerPoint, Excel, etc.
+        - `ja_warp_pdf/e0.2`: Texts extracted from PDFs created in PowerPoint, Excel, etc.
 - ja/ja_wiki
     - Japanese Wikipedia (20230720 version)
 - kaken
@@ -64,7 +64,7 @@ This dataset has the following structure. Each directory contains multiple jsonl
     - en_wiki
         - English Wikipedia (20230720 version)
     - en_dolma
-        - A portion of the [Dolma](https://arxiv.org/abs/2402.00159) dataset, consisting of English web content, academic publications, books, and more.
+        - A portion of the [Dolma](https://huggingface.co/datasets/allenai/dolma) dataset, consisting of English web content, academic publications, books, and more.
 - ko/ko_wiki
     - Korean Wikipedia
 - zh/zh_wiki
