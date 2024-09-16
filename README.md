@@ -41,8 +41,9 @@ This dataset has the following structure. Each directory contains multiple jsonl
 ```
 ( ) : Number of tokens based on llm-jp-tokenizer v3
 
-- Each jsonl has a `text` key, which is the main body of text, and a `meta` key, which contains additional information, such as document id and url.
+Each jsonl has a `text` key, which is the main body of text, and a `meta` key, which contains additional information, such as document id and url.
 
+The details of each directory are shown below.
 - ja_cc
     - A Japanese corpus that was extracted and filtered from the whole of [Common Crawl](https://commoncrawl.org/).
     - The filtering process was conducted using [Uzushio](https://github.com/WorksApplications/uzushio).
@@ -52,7 +53,7 @@ This dataset has the following structure. Each directory contains multiple jsonl
     - The filtering settings actually used can be found [here](https://github.com/WorksApplications/uzushio/blob/main/scripts/pipeline_03a.conf). 
     - For details, please refer to [these Qiita articles](https://qiita.com/eiennohito/items/0774662332778c27116f).
 - ja_warp_html/ja_warp_pdf
-    - Texts crawled from websites based on URLs collected by [the Web Archiving Project](https://warp.ndl.go.jp/) (WARP) of the National Diet Library (NDL). The URL list was provided by NDL.
+    - Texts crawled and extracted from websites based on URLs collected by [the Web Archiving Project](https://warp.ndl.go.jp/) (WARP) of the National Diet Library (NDL). The URL list was provided by NDL.
         - `ja_warp_pdf/e0`: Texts extracted from PDFs created in Word, TeX, or Ichitaro.
         - `ja_warp_pdf/e0.2`: Texts extracted from PDFs created in PowerPoint, Excel, etc.
 - ja/ja_wiki
