@@ -39,8 +39,10 @@
     └── zh_wiki  
 ```
 ( ) : llm-jp-tokenizer v3によるトークン数
-- それぞれのjsonlファイルは、テキスト内容の`text`キーと、文書idやurlなどの追加情報を含む`meta`キーで構成されています。
 
+それぞれのjsonlファイルは、テキスト内容の`text`キーと、文書idやurlなどの追加情報を含む`meta`キーで構成されています。
+
+各ディレクトリの詳細を以下に示します。
 - ja
     - ja_cc
         - [Common Crawl](https://commoncrawl.org/)全量からテキスト抽出、フィルタリングした日本語コーパス
@@ -62,7 +64,7 @@
     - en_wiki
         - 英語Wikipedia (20230720版)
     - en_dolma
-        - 英語のWebコンテンツ、学術出版物、書籍などからなる[Dolma](https://arxiv.org/abs/2402.00159)データセットの一部
+        - 英語のWebコンテンツ、学術出版物、書籍などからなる[Dolma](https://huggingface.co/datasets/allenai/dolma)データセットの一部
 - ko/ko_wiki
     - 韓国語Wikipedia
 - zh/zh_wiki
