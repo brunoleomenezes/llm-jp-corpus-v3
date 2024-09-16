@@ -59,7 +59,7 @@ The details of each directory are shown below.
 - ja/ja_wiki
     - Japanese Wikipedia (20230720 version)
 - kaken
-    - Abstract text for each research project from [KAKEN](https://kaken.nii.ac.jp/) (Grants-in-Aid for Scientific Research Database).
+    - Text of outline for each research project from [KAKEN](https://kaken.nii.ac.jp/) (Grants-in-Aid for Scientific Research Database).
 
 - en
     - en_wiki
@@ -94,4 +94,4 @@ for Language Model Development in Japanese.* Rintaro Enomoto, Arseny Tolmachev, 
 - To filter low-quality contents, the document compression rate was used. This idea was proposed by Yusuke
 Oda at one of the LLM-jp corpus building WG meetings.
 - The URL list of websites collected by WARP was provided by NDL.
-- The abstract text for each research project from KAKEN, which is operated by NII, was used.
+- The text of outline for each research project from KAKEN, which is operated by NII, was used.
