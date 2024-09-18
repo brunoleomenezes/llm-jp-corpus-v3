@@ -92,3 +92,6 @@ for Language Model Development in Japanese.* Rintaro Enomoto, Arseny Tolmachev, 
 - Uzushioにおける低品質コンテンツのフィルタリングに文書圧縮率を使用しました。このアイデアは、LLM-jpコーパス構築WGで小田悠介氏によって提案されました。
 - WARPで収集されたWebサイトのURLリストは国立国会図書館から提供いただきました。
 - 国立情報学研究所のKAKENにおける各研究課題の概要テキストを使用しました。
+
+## 問合せ先
+コーパスからの文書削除などのご要望がありましたら、llm-jp-corpus (at) nii.ac.jp にメールで連絡をお願いします。
