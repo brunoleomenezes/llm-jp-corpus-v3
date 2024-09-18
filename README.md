@@ -95,3 +95,6 @@ for Language Model Development in Japanese.* Rintaro Enomoto, Arseny Tolmachev, 
 Oda at one of the LLM-jp corpus building WG meetings.
 - The URL list of websites collected by WARP was provided by NDL.
 - The text of outline for each research project from KAKEN, which is operated by NII, was used.
+
+## Contact
+If you have any requests, such as to delete a document from the corpus, please contact us by email at llm-jp-corpus (at) nii.ac.jp.
