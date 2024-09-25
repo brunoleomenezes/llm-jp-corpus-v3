@@ -87,6 +87,8 @@ for Language Model Development in Japanese.* Rintaro Enomoto, Arseny Tolmachev, 
 - Dolma: [ODC-BY](https://opendatacommons.org/licenses/by/1-0/)
 - the Stack: リポジトリごとのライセンス
 
+本データセットは日本著作権法を適用するため、日本国内のサーバから配布しています。ライセンスの範囲内で再配布を含む利用が可能ですが、日本国外のサーバから再配布する場合には日本著作権法が適用されませんので、ご注意ください。
+
 ## 謝辞
 - 本研究のテキスト抽出処理は、JST PRESTO JPMJPR20C2およびJSPS科研費JP22K17983によって支援されました。
 - Uzushioにおける低品質コンテンツのフィルタリングに文書圧縮率を使用しました。このアイデアは、LLM-jpコーパス構築WGで小田悠介氏によって提案されました。
