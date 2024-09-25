@@ -89,6 +89,10 @@ for Language Model Development in Japanese.* Rintaro Enomoto, Arseny Tolmachev, 
 - Dolma: [ODC-BY](https://opendatacommons.org/licenses/by/1-0/)
 - Stack: License per repository
 
+**Note:** This dataset is distributed from servers within Japan to ensure it is subject to Japanese copyright law.
+While usage, including redistribution, is permitted within the scope of the license,
+please be aware that Japanese copyright law does not apply if redistributed from servers outside of Japan.
+
 ## Acknowledgements
 - The text extraction process of this work was supported by JST PRESTO JPMJPR20C2 and JSPS KAKENHI JP22K17983.
 - To filter low-quality contents, the document compression rate was used. This idea was proposed by Yusuke
