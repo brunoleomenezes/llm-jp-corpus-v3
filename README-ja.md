@@ -1,7 +1,7 @@
 [README in English](https://gitlab.llm-jp.nii.ac.jp/datasets/llm-jp-corpus-v3/-/blob/main/README.md?ref_type=heads)
 
 # LLM-jp Corpus v3
-このデータセットは、大規模言語モデルを事前学習するための日本語・英語・コードと少量の中国語、韓国語からなるコーパスです。 [LLM-jp](https://llm-jp.nii.ac.jp/)のコーパス構築ワーキンググループ(WG)が作成し、LLM-jp-3モデルの構築に用いました。 
+このデータセットは、大規模言語モデルを事前学習するための日本語・英語・コードと少量の中国語、韓国語からなるコーパスです。 [LLM-jp](https://llm-jp.nii.ac.jp/)のコーパス構築ワーキンググループ(WG)が作成し、[LLM-jp-3モデル](https://huggingface.co/llm-jp/llm-jp-3-13b)の事前学習に用いました。 
 
 # データセットの構造・詳細
 データセットの構造は以下の通りです。 各ディレクトリには複数のjsonl.gzファイルがあります。
@@ -71,6 +71,8 @@
     - 中国語Wikipedia
 - code/code_stack
     - [the Stack v1](https://huggingface.co/datasets/bigcode/the-stack)
+
+LLM-jp-3モデルの事前学習には、日本語のja_cc, ja_warp_html, ja_warp_pdf/e0, ja_wiki, kakenについて2エポック、それ以外を1エポックとした2.1Tトークンからなるデータセットを用いました。
 
 ## 参考文献
 - *Uzushio: A Distributed Huge Corpus Processor for the LLM Era.* Arseny Tolmachev, Masayoshi Hayashi, Takuro Niitsuma, Rintaro Enomoto, Hao Wang, Shuhei Kurita, Daisuke Kawahara, Kazuma Takaoka, and Yoshitaka Uchida. NLP2024. [PDF](https://www.anlp.jp/proceedings/annual_meeting/2024/pdf_dir/P3-25.pdf)
