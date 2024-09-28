@@ -2,7 +2,7 @@
 
 # LLM-jp Corpus v3
 
-This dataset is a corpus consisting of Japanese, English, code, and a small amount of Chinese and Korean text, intended for pretraining large language models. It was created by [LLM-jp](https://llm-jp.nii.ac.jp/)'s corpus building working group (WG) and used to build the LLM-jp-3 models.
+This dataset is a corpus consisting of Japanese, English, code, and a small amount of Chinese and Korean text, intended for pretraining large language models. It was created by [LLM-jp](https://llm-jp.nii.ac.jp/)'s corpus building working group (WG) and used to pretrain the [LLM-jp-3 models](https://huggingface.co/llm-jp/llm-jp-3-13b).
 
 ## Dataset Structure and Details
 This dataset has the following structure. Each directory contains multiple jsonl.gz files.
@@ -73,6 +73,7 @@ The details of each directory are shown below.
 - code/code_stack
     - [the Stack v1](https://huggingface.co/datasets/bigcode/the-stack)
 
+To pretrain the LLM-jp-3 models, we used a dataset consisting of 2.1T tokens, with 2 epochs for ja_cc, ja_warp_html, ja_warp_pdf/e0, ja_wiki, and kaken, and 1 epoch for everything else.
 
 ## References
 - *Uzushio: A Distributed Huge Corpus Processor for the LLM Era.* Arseny Tolmachev, Masayoshi Hayashi, Takuro Niitsuma, Rintaro Enomoto, Hao Wang, Shuhei Kurita, Daisuke Kawahara, Kazuma Takaoka, and Yoshitaka Uchida. NLP2024. [PDF](https://www.anlp.jp/proceedings/annual_meeting/2024/pdf_dir/P3-25.pdf)
