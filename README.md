@@ -75,7 +75,7 @@ The details of each directory are shown below.
 
 To pretrain the LLM-jp-3 models, we used a dataset consisting of 2.1T tokens, with 2 epochs for ja_cc, ja_warp_html, ja_warp_pdf/e0, ja_wiki, and kaken, and 1 epoch for everything else.
 
-## Chnage log
+## Change log
 - [2024/11/22] Added missing data to `code/code_stack/train_131.jsonl.gz, train_136.jsonl.gz` for improved dataset completeness.
 
 - [2024/09/28] Initial release
