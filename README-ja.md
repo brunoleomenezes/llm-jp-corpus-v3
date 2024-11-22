@@ -74,6 +74,11 @@
 
 LLM-jp-3モデルの事前学習には、日本語のja_cc, ja_warp_html, ja_warp_pdf/e0, ja_wiki, kakenについて2エポック、それ以外を1エポックとした2.1Tトークンからなるデータセットを用いました。
 
+## Chnage log
+- [2024/11/22] Added missing data to `code/code_stack/train_131.jsonl.gz, train_136.jsonl.gz` for improved dataset completeness.
+
+- [2024/09/28] Initial release
+
 ## 参考文献
 - *Uzushio: A Distributed Huge Corpus Processor for the LLM Era.* Arseny Tolmachev, Masayoshi Hayashi, Takuro Niitsuma, Rintaro Enomoto, Hao Wang, Shuhei Kurita, Daisuke Kawahara, Kazuma Takaoka, and Yoshitaka Uchida. NLP2024. [PDF](https://www.anlp.jp/proceedings/annual_meeting/2024/pdf_dir/P3-25.pdf)
 
