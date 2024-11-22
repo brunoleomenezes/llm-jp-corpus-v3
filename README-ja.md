@@ -74,7 +74,7 @@
 
 LLM-jp-3モデルの事前学習には、日本語のja_cc, ja_warp_html, ja_warp_pdf/e0, ja_wiki, kakenについて2エポック、それ以外を1エポックとした2.1Tトークンからなるデータセットを用いました。
 
-## Chnage log
+## Change log
 - [2024/11/22] Added missing data to `code/code_stack/train_131.jsonl.gz, train_136.jsonl.gz` for improved dataset completeness.
 
 - [2024/09/28] Initial release
