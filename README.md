@@ -34,9 +34,9 @@ This dataset has the following structure. Each directory contains multiple jsonl
 │   │   └── e0.2
 │   ├── ja_wiki (1.3B)
 │   └── kaken (0.9B)
-├── ko (0.8B)
+├── ko (0.3B)
 │   └── ko_wiki
-└── zh (0.3B)
+└── zh (0.8B)
     └── zh_wiki  
 ```
 ( ) : Number of tokens based on llm-jp-tokenizer v3
